@@ -8,11 +8,11 @@
 2. **Extract the Files:**
    - Extract the downloaded ZIP file to a temporary folder.
 
-3. **Move to WoW Addons Folder:**
+3. **Only Move the "OmniBar" folder to your WoW Addons Folder:**
    - Locate your WoW Addons folder, typically at:
-     - **Retail:** `C:\Program Files (x86)\World of Warcraft\_retail_\Interface\AddOns`
-     - **Classic:** `C:\Program Files (x86)\World of Warcraft\_classic_\Interface\AddOns`
+     - `C:\Program Files (x86)\World of Warcraft-3.3.5\Interface\AddOns`
    - Copy the extracted addon folder into the AddOns directory.
+![omniBarFolder](https://i.imgur.com/MW9Faa6.png)
 
 4. **Ensure Correct Folder Structure:**
    - The addon files should be directly inside a folder named after the addon. Avoid extra nested folders.
