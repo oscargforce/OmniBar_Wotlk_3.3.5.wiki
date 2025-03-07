@@ -24,6 +24,6 @@ This configuration is ideal for keeping ability tracking neat and integrated wit
 
 - **Icon Alignment: Left**  
 - The first icon is placed at the **right corner** of the **OmniBar1** anchor.  
-- The icons then grow consistently to the **right**, maintaining a clean and predictable layout.  
+- The icons then grow consistently to the **left**, maintaining a clean and predictable layout.  
 
 ![Example1](https://i.imgur.com/a59V6eu.png) 
