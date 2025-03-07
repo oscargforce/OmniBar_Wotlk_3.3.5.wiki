@@ -1,4 +1,3 @@
-## How to Configure an Afflicted-Style Look  
 ![afflictedExample](https://i.imgur.com/IDDL6Jv.png)
 
 **Note:**  
