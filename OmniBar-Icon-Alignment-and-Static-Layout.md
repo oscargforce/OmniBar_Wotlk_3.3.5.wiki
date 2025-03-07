@@ -16,14 +16,14 @@ To address this issue, I've introduced additional "static" layouts. These allow 
 The image below demonstrates the new **Icon Alignment** setting:  
 
 - **Icon Alignment: Right**  
-- The first icon is placed at the **top-left corner** of the **OmniBar1** anchor.  
+- The first icon is placed at the **left corner** of the **OmniBar1** anchor.  
 - The icons then grow consistently to the **right**, maintaining a clean and predictable layout.  
 
 This configuration is ideal for keeping ability tracking neat and integrated with party frames, enhancing both functionality and clarity. 
 ![Example1](https://i.imgur.com/3SiT8wv.png) 
 
 - **Icon Alignment: Left**  
-- The first icon is placed at the **top-right corner** of the **OmniBar1** anchor.  
+- The first icon is placed at the **right corner** of the **OmniBar1** anchor.  
 - The icons then grow consistently to the **right**, maintaining a clean and predictable layout.  
 
 ![Example1](https://i.imgur.com/a59V6eu.png) 
