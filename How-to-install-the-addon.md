@@ -3,7 +3,7 @@
 1. **Download the Addon:**
    - Go to the GitHub repository of the Omnibar Addon.
    - Click on the green "Code" button and select "Download ZIP."  
-![greenButtonImg](https://imgur.com/a/ukjbnRv)
+ ![greenButtonImg](https://i.imgur.com/5bNTji3.png)
 
 2. **Extract the Files:**
    - Extract the downloaded ZIP file to a temporary folder.
@@ -25,10 +25,4 @@
    - Enter the game and test if the addon is working properly.
    - Use the new test mode and features to configure it to your liking.
 
----
-
-## Conclusion
-These new features aim to enhance the customization, clarity, and functionality of the Omnibar Addon. With dynamic adjustments, new animation styles, and advanced filtering, users can experience a more tailored and strategic gameplay experience.
-
-Thank you for exploring the new features!
 
