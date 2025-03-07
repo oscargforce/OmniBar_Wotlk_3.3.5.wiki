@@ -9,6 +9,7 @@ I've integrated a custom countdown feature directly into the addon, which can be
 
 1. **Enable Custom Countdown Text:**  
    In the bar settings, check the **Custom Countdown Text** option.
+![optionExample0](https://i.imgur.com/pbFQfAM.png)
 
 2. **Set Countdown Text Position:**  
    A new dropdown will appear in the options panel labeled **Countdown Text Position**.  
