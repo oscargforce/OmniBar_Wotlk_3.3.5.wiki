@@ -19,7 +19,7 @@ The image below demonstrates the new **Icon Alignment** setting:
 - The first icon is placed at the **left corner** of the **OmniBar1** anchor.  
 - The icons then grow consistently to the **right**, maintaining a clean and predictable layout.  
 
-This configuration is ideal for keeping ability tracking neat and integrated with party frames, enhancing both functionality and clarity. 
+This configuration is ideal for keeping ability tracking neat and integrated with party frames, enhancing both functionality and clarity.  
 ![Example1](https://i.imgur.com/3SiT8wv.png) 
 
 - **Icon Alignment: Left**  
